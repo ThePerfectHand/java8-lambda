@@ -1,0 +1,54 @@
+Q. what is lambda ?
+--lambda is anonymous function which has NO NAME , NO MODIFIER, NO RETURN TYPE.
+
+Q. Benefits of lambda?
+--Reduced the line of codes
+--Sequential and parallel execution support by passing behavior as an argument in methods.
+--To Call API's Very effectively.(Predefined CLASSES AND Interface)
+--To write more readable, Maintainable and Concise code.
+
+
+Q. Important Rules of Lambda
+--If the body of Lambda Expression contain only one statement then curly braces are optional. 
+  examples:- ()->sopln("-----")     not like this :-  ()->{sopln("-----")}
+  
+--Java compiler also enter the type of variables passed in arguments, Hence type is optional.
+  examples1:- public int sum(int a, int b){sopln(a+b);
+    BUT we can use like as well (int a, int b)-> {sopln(a+b);}
+    
+-- examples2:- public int getLength(String str){return str.length();}
+     BUT we can use like as well in java8 (str)->str.length();
+     
+     
+Q. Functional Interface
+--If the Interface contains only one abstract methods then it is functional Interface.
+  Ex:- Runnable ,Callable and Comparable etc...
+==To call lambda we require functional Interface.
+--Lambda is used to implement functional interface in very simple and short manner.
+--We can add @FunctionalInterface above the Interface. iF not then also fine.
+
+
+Q. We can add more than one abstract method but it wont work like Functional Interface.
+--A lambda expression provides an implementation for one method only.If a functional interface
+   had multiple abstract methods,the compiler would not be able to determine which method the 
+   lambda expression is implementing. This would lead to ambiguity and errors.
+   
+--Implementation of INTERFACE
+ 1st-- Create separate class and Implements this interface in this case need to create
+     more classes instead of that we can use
+ 2nd--anonymous class for implementing interface. in main methods by the same interface name
+   means no need to create Impl class.
+3.BY USING LAMBDA EXPRESSION.
+   
+BY using lambda we can create as much as thread.
+   
+ 
+ 
+ ActionListener:-  listener interface for receiving action events, processing an action event.
+                 It has only one method i.e  public void actionPerformed(ActionEvent e);
+                 
+      FOR Implementation purpose we can use the same 3 ways as above by Impl, anonymous or lambda.
+      
+      
+      
+ 
